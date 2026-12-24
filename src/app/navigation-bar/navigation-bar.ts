@@ -1,8 +1,9 @@
-import { Component } from "@angular/core";
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 
 @Component({
-  selector: "app-navigation-bar",
+  selector: 'app-navigation-bar',
   imports: [],
-  templateUrl: "./navigation-bar.html",
+  changeDetection: ChangeDetectionStrategy.Eager,
+  templateUrl: './navigation-bar.html',
 })
 export class NavigationBar {}
